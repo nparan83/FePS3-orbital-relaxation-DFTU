@@ -1,0 +1,10 @@
+durum,dE_meV_Fe,gap_eV,azinlik_karakter,U_eV,kaynak
+m2/m4,0.0,1.589,0.73 xy+0.27 yz,3.0,dft1/orb_m12_barbun.log
+m3/m5,8.47,1.666,0.73 x^2-y^2+0.26 xz,3.0,dft1/orb_m12_barbun.log
+m1,159.44,1.311,1.00 z^2,3.0,dft1/orb_m12_barbun.log
+m4,,1.209,,2.25,dft1/jmap_atom_ozet_2e.log
+m4,,1.347,,2.5,dft1/orbgap_ozet_barbun.log
+m4,,1.589,,3.0,dft1/jmap_atom_ozet_2e.log
+m4,,1.789,,3.5,dft1/jmap_atom_ozet_2e.log
+m4->metal,,0.0,,1.5,dft1/orbgap_ozet_barbun.log
+m4->metal,,0.0,,2.0,dft1/orbgap_ozet_barbun.log

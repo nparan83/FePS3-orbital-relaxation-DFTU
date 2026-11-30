@@ -1,0 +1,7 @@
+hesap,spin,aile,E_Ry,iter,dE_NC_meV_Fe,dE_NC_yazdirilan,dE_PAW_P7,fark_NC_PAW,kaynak
+p11b_col/zigzagA_2222,zigzag,AAAA,-1322.992405,21,0.0,0.0,0.0,0.0,"Nejdet yapistirma 27.11.2026 (read_b11b.py, job 7068657); PAW: P7_spin_orbital_enerjiler_U485.csv (df9f381b)"
+p11b_col/zigzagX_2332,zigzag,ABBA,-1322.992061,31,1.17,1.17,0.65,0.52,"Nejdet yapistirma 27.11.2026 (read_b11b.py, job 7068657); PAW: P7_spin_orbital_enerjiler_U485.csv (df9f381b)"
+p11b_col/neelX_2332,neel,ABBA,-1322.99207,33,1.14,1.14,0.2,0.94,"Nejdet yapistirma 27.11.2026 (read_b11b.py, job 7068657); PAW: P7_spin_orbital_enerjiler_U485.csv (df9f381b)"
+p11b_col/neelA_3333,neel,BBBB,-1322.990962,30,4.91,4.91,3.34,1.57,"Nejdet yapistirma 27.11.2026 (read_b11b.py, job 7068657); PAW: P7_spin_orbital_enerjiler_U485.csv (df9f381b)"
+p11b_col/FMA_2222,FM,AAAA,-1322.98654,20,19.95,19.95,21.75,-1.8,"Nejdet yapistirma 27.11.2026 (read_b11b.py, job 7068657); PAW: P7_spin_orbital_enerjiler_U485.csv (df9f381b)"
+p11b_col/FMX_2332,FM,ABBA,-1322.988125,31,14.56,14.56,15.78,-1.22,"Nejdet yapistirma 27.11.2026 (read_b11b.py, job 7068657); PAW: P7_spin_orbital_enerjiler_U485.csv (df9f381b)"

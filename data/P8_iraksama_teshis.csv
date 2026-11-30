@@ -1,0 +1,4 @@
+hesap,iterasyon,acc_it1_Ry,acc_min_Ry,acc_son_Ry,negrho_up_it1,negrho_up_max,absmag_it1,absmag_son,Etot_it1_Ry,Etot_son_Ry,Tr_ns_Fe1_baslangic,Tr_ns_Fe1_it1,wall
+zigzag_so,300,7150218.94976224,103781.21803649,402965.66755476,3.682,13.39,7994.26,3097.62,-446.33984993,-2366.75792651,6.00000,5.05327,6h50m
+FM_so,300,6987906.48071832,1343.44049879,134541.4234488,1.571,7.868,7904.43,5909.28,-1474.2190252,-2377.1550746,6.00000,5.04471,6h13m
+# kaynak: p8_cikti.tgz (md5 6de2c7225a8d881fd3b62daff6904013), p8/zigzag_so.out ve p8/FM_so.out; QE 7.5, noncollinear+SOC, FR PAW psl 1.0.0, Dudarev U 4.85 ortho-atomic, k 6x4x6, beta 0.2. nso hesaplari average_pp (1) ile basta durdu.

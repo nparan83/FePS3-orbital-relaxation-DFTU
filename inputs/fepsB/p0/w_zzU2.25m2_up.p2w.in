@@ -1,0 +1,9 @@
+&inputpp
+  outdir = './out_zzU2.25m2'
+  prefix = 'zzU2.25m2'
+  seedname = 'w_zzU2.25m2_up'
+  spin_component = 'up'
+  write_mmn = .true.
+  write_amn = .true.
+  write_unk = .false.
+/

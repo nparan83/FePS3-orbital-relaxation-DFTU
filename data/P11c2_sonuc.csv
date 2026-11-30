@@ -1,0 +1,4 @@
+test,kurulum,yakinsadi,iter,acc_son,absmag,mtot,Tr_Fe1_up_down,wall,s_per_it,not,kaynak
+g_cc (P11c),"kolinear SR PAW, QE 7.2",EVET,60,5.1E-09,15.48,-0.00,4.96570/1.42864,6m18.48s,6,referans,"P11c: pasted-text-2026-11-27T12-53-43.txt (job 7076411); P11c-2: Nejdet yapistirma (job 7078715, 02:30:21), read_b11c.py"
+g_nc (P11c),"noncollinear SOC yok SR PAW, QE 7.2",HAYIR,300,0.00007061,26.96,0.29 0.00 -0.00,4.98717/0.17765,2h36m,31,fiziksel olmayan durum,"P11c: pasted-text-2026-11-27T12-53-43.txt (job 7076411); P11c-2: Nejdet yapistirma (job 7078715, 02:30:21), read_b11c.py"
+g_so (P11c-2),"SOC + U FR PAW (Fe.rel 0.2.1), QE 7.2",HAYIR (max_seconds),234,0.00003265,27.8,-1.18 0.00 0.01,4.98727/0.17859,2h30m,38,g_nc ile ayni fiziksel olmayan durum; saglik olcutu (abs_mag 15-16) gecilmedi,"P11c: pasted-text-2026-11-27T12-53-43.txt (job 7076411); P11c-2: Nejdet yapistirma (job 7078715, 02:30:21), read_b11c.py"

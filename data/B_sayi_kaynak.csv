@@ -1,0 +1,50 @@
+nicelik,deger,tur,kaynak
+"U_out (U_in 2.25, aile A / B)",5.0972 / 5.1149 eV,DFT+U,fepsB/B_kaynak_ham.txt (artifact 634ecf78; TRUBA fepsB/p0/zzU2.25m2|m3.Hubbard_parameters.dat)
+"U_out (U_in 5.10, aile A / B)",4.8528 / 4.8505 eV,DFT+U,fepsB/B_kaynak_ham.txt (artifact 634ecf78; TRUBA fepsB/p2/zzU5.10m2|m3.Hubbard_parameters.dat)
+"U_out (U_in 4.85, aile A / B; nq 1x1x1)",4.8741 / 4.8732 eV,DFT+U,fepsB/B_kaynak_ham.txt (artifact 634ecf78; TRUBA fepsB/p3/zzU4.85m2|m3.Hubbard_parameters.dat)
+"U_out (U_in 4.85, aile A; nq 2x1x2)",4.8823 eV -> U_LR = 4.88 eV,DFT+U,fepsB/B_kaynak_ham.txt (artifact 634ecf78; TRUBA fepsB/p4q/zzU4.85m2.Hubbard_parameters.dat)
+"Fe-Fe arasi Hubbard matris elemanlari (U 4.85, A)",-0.018 ... -0.103 eV,DFT+U,"fepsB/B_kaynak_ham.txt (artifact 634ecf78; TRUBA fepsB/p3/zzU4.85m2.Hubbard_parameters.dat, Hubbard matrix)"
+ecut yakinsamasi FM-zz (U 3.0; 70 vs 90 Ry),31.795 vs 31.627 meV/Fe (fark 0.17),DFT+U,"B_kaynak_ham.txt (artifact 634ecf78; TRUBA dft1/conv/ec*_{FM,zigzag}.out)"
+k yakinsamasi FM-zz (U 3.0; 6x4x6 vs 8x4x8),31.795 vs 32.063 meV/Fe (fark 0.27),DFT+U,"B_kaynak_ham.txt (artifact 634ecf78; TRUBA dft1/conv/k*_{FM,zigzag}.out)"
+E_zzB - E_zzA (U 4.85),+6.83 meV/Fe,DFT+U,fepsB/P7_spin_orbital_enerjiler_U485.csv (artifact df9f381b)
+zz ABBA - zz AAAA,+0.65 meV/Fe,DFT+U,fepsB/P7_spin_orbital_enerjiler_U485.csv (artifact df9f381b)
+Neel ABBA - zz AAAA,+0.20 meV/Fe (k 8x5x8: +0.20),DFT+U,fepsB/P7_spin_orbital_enerjiler_U485.csv (artifact df9f381b)
+Neel AAAA - zz AAAA,+3.11 meV/Fe,DFT+U,fepsB/P7_spin_orbital_enerjiler_U485.csv (artifact df9f381b)
+Neel BBBB - zz AAAA,+3.34 meV/Fe,DFT+U,fepsB/P7_spin_orbital_enerjiler_U485.csv (artifact df9f381b)
+FM ABBA - zz AAAA,+15.78 meV/Fe,DFT+U,fepsB/P7_spin_orbital_enerjiler_U485.csv (artifact df9f381b)
+FM AAAA - zz AAAA,+21.75 meV/Fe,DFT+U,fepsB/P7_spin_orbital_enerjiler_U485.csv (artifact df9f381b)
+FM BBBB - zz AAAA,+24.71 meV/Fe,DFT+U,fepsB/P7_spin_orbital_enerjiler_U485.csv (artifact df9f381b)
+orbital gevseme Neel,3.11-0.20 = 2.91 meV/Fe,turetilen,fepsB/P7_spin_orbital_enerjiler_U485.csv (artifact df9f381b)
+orbital gevseme FM,21.75-15.78 = 5.97 meV/Fe,turetilen,fepsB/P7_spin_orbital_enerjiler_U485.csv (artifact df9f381b)
+"MFT (TB2J 84 WF) FM-zz, aile A",31.49 meV/Fe,MFT,Ising_durum_enerjileri_MFT_U485.csv (4ba6cc6d); fepsB/P6_dogrudan_enerjiler_U485.csv (79ecc66e)
+"MFT Neel-zz, aile A",-2.92 meV/Fe (dogrudan +3.11),MFT,Ising_durum_enerjileri_MFT_U485.csv (4ba6cc6d); fepsB/P6_dogrudan_enerjiler_U485.csv (79ecc66e)
+"MFT Neel-zz, aile B",-10.84 meV/Fe (dogrudan zzB icinde -3.49),MFT,Ising_durum_enerjileri_MFT_U485.csv (4ba6cc6d); fepsB/P7_spin_orbital_enerjiler_U485.csv (artifact df9f381b)
+U taramasi Neel-zz (3.00/4.85/5.40/6.00),+3.46 / +0.20 / -3.40 / -2.08 meV/Fe,DFT+U,fepsB/P10_ozet_en_dusuk.csv (2fc5edeb); fepsB/P9_U_taramasi.csv v2 (a556fa6e)
+U taramasi FM-zz (3.00/4.85/5.40/6.00),22.79 / 15.78 / 10.76 / 10.58 meV/Fe,DFT+U,fepsB/P10_ozet_en_dusuk.csv (2fc5edeb); fepsB/P9_U_taramasi.csv v2 (a556fa6e)
+NC PseudoDojo vs PAW (U 4.85),Neel ABBA +1.14 vs +0.20; FM ABBA +14.56 vs +15.78; fark -1.80...+1.57,DFT+U,fepsB/P11b_col_NC_vs_PAW.csv (252ab210)
+deney E_FM - E_zz,9.3367 meV/Fe = 2 muB(39.35 T + 41.3 T),deney,"Wildes et al. PRB 101, 024415 (2020) + erratum PRB 113, 019902(E) (2026); Makaleler/wildes2020.pdf, Wildes_2020_Erratum.pdf"
+"FM-zz / deney (PAW, U 4.85)",1.69,turetilen,fepsB/P7_spin_orbital_enerjiler_U485.csv (artifact df9f381b)
+"FM-zz / deney (NC, U 4.85)",1.56,turetilen,fepsB/P11b_col_NC_vs_PAW.csv (252ab210)
+min FM-zz / deney (U 6.00),1.13,turetilen,fepsB/P10_ozet_en_dusuk.csv (2fc5edeb)
+"Yang SOC+U tek katman U 3.6: FM-zz, Neel-zz","17.1, +30.5 meV/f.u.",literatur,"Yang et al. PRB 110, 024427 (2024) Tablo I (articles/10.1103_PhysRevB.110.024427.pdf)"
+"Yang SOC+U U 4.0: FM-zz, Neel-zz","15.6, +24.4 meV/f.u.",literatur,Yang 2024 SM tablosu
+Yang Fe orbital momenti,0.73-0.85 muB,literatur,Yang 2024 Tablo I
+yapi,"C2/m, a 5.931, b 10.309, c 6.730 A, beta 107.20",deney,"Jena et al. PRB 113, 064429 (2026) Tablo I"
+fixed-occupation KS gap U 4.85 (A / B),2.16 / 2.18 eV (A: 6.2828/8.4407; B: 6.2760/8.4574),DFT+U,pasted-text-2026-11-30T07-54-00.txt (artifact 2053b9e0): TRUBA fepsB/p3/zzU4.85m2|m3_fx.out
+Fe moment U 4.85 (A / B; QE kure r = 0.177 alat),"3.539 / 3.540 muB (durumdaki 3.64 KAYNAKSIZ, kullanilmaz)",DFT+U,Nejdet yapistirma 30.11.2026: TRUBA fepsB/p3/zzU4.85m2|m3.out atom 1-4 magn=
+E zz A / B (U 4.85),-2334.68607007 / -2334.68406055 Ry,DFT+U,"pasted-text-2026-11-30T07-54-00.txt: p3/zzU4.85m2.out, m3.out"
+k_M (bulk FePS3),"[0 1 1/2], katmanlar arasi AFM",deney,"Lancon et al. PRB 94, 214407 (2016), ozet; Makaleler/Lançon2016.pdf"
+"J1, J katmanlar arasi (INS, Lancon kendi konvansiyonu)",1.46 / -0.0073 meV,deney,Lancon 2016 ozet
+FM-zz / deney (U 3.00) ; asim PAW U 4.85,2.44 ; 15.78-9.34 = 6.44 meV/Fe,turetilen,P10_ozet_en_dusuk.csv; P7
+U 5.40 / 6.00 en dusuk zigzag desenleri,BBAA=AABB (-3.81 vs BABA) / AABA=ABAA (-3.12 vs BABB),DFT+U,P9_U_taramasi.csv v2 (a556fa6e)
+"Fe merkezli WF sayisi (d<0.5 A), her aile/spin","20 (A up, A dn, B up, B dn)",Wannier90,"TRUBA fepsB/p5_wannier_spreads.csv (md5 4f28353b2093ce8c5cbbdaf91bb72dbc, 337 satir; wsp_b.py md5 62a70b1e2d202351e1646c2e095d7a29; ham p3/x_zzU4.85m2|m3_up|dn.wout)"
+Fe WF ortalama yayilim A up / A dn / B up / B dn,0.904 / 0.906 / 0.899 / 0.899 A^2,Wannier90,"TRUBA fepsB/p5_wannier_spreads.csv (md5 4f28353b2093ce8c5cbbdaf91bb72dbc, 337 satir; wsp_b.py md5 62a70b1e2d202351e1646c2e095d7a29; ham p3/x_zzU4.85m2|m3_up|dn.wout)"
+Fe WF maks yayilim A up / A dn / B up / B dn,1.827 / 1.806 / 1.761 / 1.757 A^2,Wannier90,"TRUBA fepsB/p5_wannier_spreads.csv (md5 4f28353b2093ce8c5cbbdaf91bb72dbc, 337 satir; wsp_b.py md5 62a70b1e2d202351e1646c2e095d7a29; ham p3/x_zzU4.85m2|m3_up|dn.wout)"
+A dn ek Fe-yakin WF (WF71),"20.10 A^2, Fe2'den 1.34 A",Wannier90,"TRUBA fepsB/p5_wannier_spreads.csv (md5 4f28353b2093ce8c5cbbdaf91bb72dbc, 337 satir; wsp_b.py md5 62a70b1e2d202351e1646c2e095d7a29; ham p3/x_zzU4.85m2|m3_up|dn.wout)"
+Omega toplam A up / A dn / B up / B dn,218.25 / 220.69 / 223.91 / 223.35 A^2,Wannier90,"TRUBA fepsB/p5_wannier_spreads.csv (md5 4f28353b2093ce8c5cbbdaf91bb72dbc, 337 satir; wsp_b.py md5 62a70b1e2d202351e1646c2e095d7a29; ham p3/x_zzU4.85m2|m3_up|dn.wout)"
+Disentanglement,4 durumda 'criteria satisfied',Wannier90,"TRUBA fepsB/p5_wannier_spreads.csv (md5 4f28353b2093ce8c5cbbdaf91bb72dbc, 337 satir; wsp_b.py md5 62a70b1e2d202351e1646c2e095d7a29; ham p3/x_zzU4.85m2|m3_up|dn.wout)"
+"TB2J Fe Wannier yuk / |moment|, aile A","6.3403-6.3437 e / 3.6141-3.6157 muB (+,-,-,+)",TB2J,"TRUBA fepsB/p5_tb2j_fe.csv (md5 7ca7fd9538894f6d7585a94b8000b1ab, 9 satir; tb2j_fe.py md5 84af27adc41502b4467175d8c7822729; ham p3/TB2J84_zzU4.85m2|m3/exchange.out)"
+"TB2J Fe Wannier yuk / |moment|, aile B","6.3371-6.3417 e / 3.6170-3.6194 muB (+,-,-,+)",TB2J,"TRUBA fepsB/p5_tb2j_fe.csv (md5 7ca7fd9538894f6d7585a94b8000b1ab, 9 satir; tb2j_fe.py md5 84af27adc41502b4467175d8c7822729; ham p3/TB2J84_zzU4.85m2|m3/exchange.out)"
+56-WF disentanglement (3 kosu x 2 spin),6/6 'not satisfied',Wannier90,"TRUBA terminal 30.11.2026: grep 'satisf' p0/w_zzU2.25m2_up|dn.wout, p3/w_zzU4.85m2|m3_up|dn.wout"
+Ilyas 2024 DFT ayarlari (bulk),"abinit LDA+U PAW, U 2.7 eV (ACBN0, octopus), k 8x6x8, wannier90 + TB2J kuvvet teoremi, zigzag temel durum",literatur,Makaleler/Ilyas2024_arXiv2507.06371.pdf s.11 (Methods: First principles calculations)
+Ilyas 2024 J (Ext. Data Table 3),"J1F -0.56, J1A -1.40, J2F 0.01, J2A 0.43, J3 0.53, Delta 2.46 meV (B'de kullanilmiyor)",literatur,Makaleler/Ilyas2024_arXiv2507.06371.pdf s.26

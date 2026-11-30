@@ -1,0 +1,139 @@
+&CONTROL
+  calculation = 'scf'
+  prefix = 'x3U2.25S'
+  outdir = './out_x3U2.25S'
+  pseudo_dir = '/arf/scratch/nparan/FePS3/pseudo'
+  tprnfor = .true.
+  tstress = .true.
+/
+&SYSTEM
+  ibrav = 0
+  nat = 40
+  ntyp = 10
+  ecutwfc = 70.0
+  ecutrho = 560.0
+  occupations = 'smearing'
+  smearing = 'gaussian'
+  degauss = 0.005
+  nspin = 2
+  starting_magnetization(1) = 0.8
+  starting_magnetization(2) = 0.8
+  starting_magnetization(3) = 0.8
+  starting_magnetization(4) = -0.8
+  starting_magnetization(5) = 0.8
+  starting_magnetization(6) = 0.8
+  starting_magnetization(7) = -0.8
+  starting_magnetization(8) = -0.8
+  starting_ns_eigenvalue(1,2,1) = 0.0
+  starting_ns_eigenvalue(2,2,1) = 0.0
+  starting_ns_eigenvalue(3,2,1) = 1.0
+  starting_ns_eigenvalue(4,2,1) = 0.0
+  starting_ns_eigenvalue(5,2,1) = 0.0
+  starting_ns_eigenvalue(1,2,2) = 0.0
+  starting_ns_eigenvalue(2,2,2) = 0.0
+  starting_ns_eigenvalue(3,2,2) = 1.0
+  starting_ns_eigenvalue(4,2,2) = 0.0
+  starting_ns_eigenvalue(5,2,2) = 0.0
+  starting_ns_eigenvalue(1,2,3) = 0.0
+  starting_ns_eigenvalue(2,2,3) = 0.0
+  starting_ns_eigenvalue(3,2,3) = 1.0
+  starting_ns_eigenvalue(4,2,3) = 0.0
+  starting_ns_eigenvalue(5,2,3) = 0.0
+  starting_ns_eigenvalue(1,1,4) = 0.0
+  starting_ns_eigenvalue(2,1,4) = 1.0
+  starting_ns_eigenvalue(3,1,4) = 0.0
+  starting_ns_eigenvalue(4,1,4) = 0.0
+  starting_ns_eigenvalue(5,1,4) = 0.0
+  starting_ns_eigenvalue(1,2,5) = 0.0
+  starting_ns_eigenvalue(2,2,5) = 1.0
+  starting_ns_eigenvalue(3,2,5) = 0.0
+  starting_ns_eigenvalue(4,2,5) = 0.0
+  starting_ns_eigenvalue(5,2,5) = 0.0
+  starting_ns_eigenvalue(1,2,6) = 0.0
+  starting_ns_eigenvalue(2,2,6) = 0.0
+  starting_ns_eigenvalue(3,2,6) = 1.0
+  starting_ns_eigenvalue(4,2,6) = 0.0
+  starting_ns_eigenvalue(5,2,6) = 0.0
+  starting_ns_eigenvalue(1,1,7) = 0.0
+  starting_ns_eigenvalue(2,1,7) = 0.0
+  starting_ns_eigenvalue(3,1,7) = 1.0
+  starting_ns_eigenvalue(4,1,7) = 0.0
+  starting_ns_eigenvalue(5,1,7) = 0.0
+  starting_ns_eigenvalue(1,1,8) = 0.0
+  starting_ns_eigenvalue(2,1,8) = 1.0
+  starting_ns_eigenvalue(3,1,8) = 0.0
+  starting_ns_eigenvalue(4,1,8) = 0.0
+  starting_ns_eigenvalue(5,1,8) = 0.0
+/
+&ELECTRONS
+  conv_thr = 1.0d-8
+  mixing_beta = 0.3
+  electron_maxstep = 300
+/
+ATOMIC_SPECIES
+Fe1 55.845 Fe.pbe-spn-kjpaw_psl.0.2.1.UPF
+Fe2 55.845 Fe.pbe-spn-kjpaw_psl.0.2.1.UPF
+Fe3 55.845 Fe.pbe-spn-kjpaw_psl.0.2.1.UPF
+Fe4 55.845 Fe.pbe-spn-kjpaw_psl.0.2.1.UPF
+Fe5 55.845 Fe.pbe-spn-kjpaw_psl.0.2.1.UPF
+Fe6 55.845 Fe.pbe-spn-kjpaw_psl.0.2.1.UPF
+Fe7 55.845 Fe.pbe-spn-kjpaw_psl.0.2.1.UPF
+Fe8 55.845 Fe.pbe-spn-kjpaw_psl.0.2.1.UPF
+P 30.974 P.pbe-n-kjpaw_psl.1.0.0.UPF
+S 32.060 S.pbe-n-kjpaw_psl.1.0.0.UPF
+CELL_PARAMETERS angstrom
+     11.86200000     0.00000000     0.00000000
+      0.00000000    10.30900000     0.00000000
+     -1.99011518     0.00000000     6.42902338
+ATOMIC_POSITIONS crystal
+Fe1    0.25000000   0.16745000   0.50000000
+Fe2    0.00000000   0.66745000   0.50000000
+Fe3    0.25000000   0.83255000   0.50000000
+Fe4    0.00000000   0.33255000   0.50000000
+Fe5    0.75000000   0.16745000   0.50000000
+Fe6    0.50000000   0.66745000   0.50000000
+Fe7    0.75000000   0.83255000   0.50000000
+Fe8    0.50000000   0.33255000   0.50000000
+S      0.12530000   0.50000000   0.74720000
+S      0.37530000   0.00000000   0.74720000
+S      0.37470000   0.50000000   0.25280000
+S      0.12470000   0.00000000   0.25280000
+S      0.37405000   0.33436000   0.74820000
+S      0.12405000   0.83436000   0.74820000
+S      0.12595000   0.33436000   0.25180000
+S      0.37595000   0.83436000   0.25180000
+S      0.12595000   0.66564000   0.25180000
+S      0.37595000   0.16564000   0.25180000
+S      0.37405000   0.66564000   0.74820000
+S      0.12405000   0.16564000   0.74820000
+P      0.27850000   0.50000000   0.66990000
+P      0.02850000   0.00000000   0.66990000
+P      0.22150000   0.50000000   0.33010000
+P      0.47150000   0.00000000   0.33010000
+S      0.62530000   0.50000000   0.74720000
+S      0.87530000   0.00000000   0.74720000
+S      0.87470000   0.50000000   0.25280000
+S      0.62470000   0.00000000   0.25280000
+S      0.87405000   0.33436000   0.74820000
+S      0.62405000   0.83436000   0.74820000
+S      0.62595000   0.33436000   0.25180000
+S      0.87595000   0.83436000   0.25180000
+S      0.62595000   0.66564000   0.25180000
+S      0.87595000   0.16564000   0.25180000
+S      0.87405000   0.66564000   0.74820000
+S      0.62405000   0.16564000   0.74820000
+P      0.77850000   0.50000000   0.66990000
+P      0.52850000   0.00000000   0.66990000
+P      0.72150000   0.50000000   0.33010000
+P      0.97150000   0.00000000   0.33010000
+K_POINTS automatic
+  3 4 6 0 0 0
+HUBBARD {ortho-atomic}
+U Fe1-3d 2.25
+U Fe2-3d 2.25
+U Fe3-3d 2.25
+U Fe4-3d 2.25
+U Fe5-3d 2.25
+U Fe6-3d 2.25
+U Fe7-3d 2.25
+U Fe8-3d 2.25

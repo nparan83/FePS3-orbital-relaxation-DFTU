@@ -1,0 +1,37 @@
+U_eV,spin,orbital_deseni,E_minus_Eref_meV_Fe,kaynak,referans
+3.0,FM,ABBA,22.79,p9 FMX_2332,zigzag AAAA
+3.0,FM,AAAA,33.9,p9 FMA_2222,zigzag AAAA
+3.0,neel,BAAB,3.46,p9 neelA_3333,zigzag AAAA
+3.0,neel,AAAA,7.9,p9 neelX_2332,zigzag AAAA
+3.0,zigzag,AAAA,0.0,p9 zigzagA_2222,zigzag AAAA
+3.0,zigzag,ABBA,0.65,p9 zigzagX_2332,zigzag AAAA
+4.85,FM,ABBA,15.78,p7 FMX_2332,zigzag AAAA
+4.85,FM,AAAA,21.75,p6 FMA_2222,zigzag AAAA
+4.85,FM,BBBB,24.71,p6 FMB_3333,zigzag AAAA
+4.85,neel,ABBA,0.2,p6/p7k,zigzag AAAA
+4.85,neel,AAAA,3.11,p6 neelB_3333,zigzag AAAA
+4.85,neel,BBBB,3.34,p7 neelB_2222,zigzag AAAA
+4.85,zigzag,AAAA,0.0,p3 zzU4.85m2,zigzag AAAA
+4.85,zigzag,ABBA,0.65,p7 zigzagX_2332,zigzag AAAA
+4.85,zigzag,AABB,3.65,p7 zigzagX_2233,zigzag AAAA
+4.85,zigzag,BBBB,6.83,p3 zzU4.85m3,zigzag AAAA
+4.85,zigzag,ABAB,7.8,p7 zigzagX_2323,zigzag AAAA
+5.4,FM,ABBA,6.95,p9_U5.40 FMX_2332,zigzag BABA (p9 zigzagA_2222)
+5.4,FM,AAAA,12.03,p9_U5.40 FMA_2222,zigzag BABA (p9 zigzagA_2222)
+5.4,neel,BAAB,-7.21,p9_U5.40 neelX_2332,zigzag BABA (p9 zigzagA_2222)
+5.4,neel,AAAA,-4.64,p9_U5.40 neelA_3333,zigzag BABA (p9 zigzagA_2222)
+5.4,zigzag,BBAA,-3.81,p9_U5.40 zigzagX_2332,zigzag BABA (p9 zigzagA_2222)
+5.4,zigzag,AABB,-3.81,p9_U5.40 zigzagX_3223,zigzag BABA (p9 zigzagA_2222)
+5.4,zigzag,BABA,0.0,p9_U5.40 zigzagA_2222,zigzag BABA (p9 zigzagA_2222)
+5.4,zigzag,ABAB,0.0,p9_U5.40 zigzagX_3333,zigzag BABA (p9 zigzagA_2222)
+6.0,FM,ABBA,7.46,p9_U6.00 FMX_2332,zigzag BABB (p9 zigzagA_2222)
+6.0,FM,AAAA,11.76,p9_U6.00 FMA_2222,zigzag BABB (p9 zigzagA_2222)
+6.0,neel,ABBA,-5.2,p9_U6.00 neelA_3333,zigzag BABB (p9 zigzagA_2222)
+6.0,neel,BBBB,-2.32,p9_U6.00 neelX_2332,zigzag BABB (p9 zigzagA_2222)
+6.0,zigzag,AABA,-3.12,p9_U6.00 zigzagX_3223,zigzag BABB (p9 zigzagA_2222)
+6.0,zigzag,ABAA,-3.12,p9_U6.00 zigzagX_3333,zigzag BABB (p9 zigzagA_2222)
+6.0,zigzag,BABB,0.0,p9_U6.00 zigzagA_2222,zigzag BABB (p9 zigzagA_2222)
+6.0,zigzag,BBAB,0.0,p9_U6.00 zigzagX_2332,zigzag BABB (p9 zigzagA_2222)
+6.0,zigzag,BBBA,0.0,p9_U6.00 zigzagX_2323,zigzag BABB (p9 zigzagA_2222)
+6.0,zigzag,ABBB,0.0,p9_U6.00 zigzagX_3322,zigzag BABB (p9 zigzagA_2222)
+# kaynak: read_b9.py (md5 c1ee40a99c6521ad856a7bf7957c22a9) ciktilari: P9 (jobs 7046426/27) ve P10 (jobs 7052278/79, Nejdet 25.11.2026); U 4.85 P6-P7 (read_b7.py). Enerjiler her U icin satirdaki referansa gore; spin duzenleri arasi karsilastirma en dusuk desenlerle yapilir. 20 atom, 4 Fe, k 6x4x6, ecut 70, QE 7.2, SOC yok. U >= 5.40 icin saf aile zigzag (AAAA/BBBB) elde edilemedi.

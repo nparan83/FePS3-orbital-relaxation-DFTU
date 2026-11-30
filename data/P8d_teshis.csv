@@ -1,0 +1,7 @@
+test,kurulum,acc_it1_Ry,acc_it15_Ry,negrho_max,absmag_ilk,absmag_son,wall,saglikli
+d5,"kolinear, SR psl1.0.0, U ortho-atomic",288.0835812,0.39535009,1.681,40.29,15.84,1m43s,evet
+d4,"noncollinear SOC yok, SR psl1.0.0, U ortho-atomic",9.72349492,0.00228517,0.0,20.97,15.87,4m14s,evet
+d1,"SOC, FR PAW, U yok",7150219.23989485,8369117.58188705,15.5,7994.23,7613.2,6m44s,hayir
+d2,"SOC, FR PAW, U atomic",7150229.55075068,5501298.23588277,11.66,7994.26,6356.87,7m41s,hayir
+d3,"SOC, FR PAW, U ortho-atomic, nosym",7118220.66273636,7029612.11027073,42.69,8011.27,7922.74,16m01s,hayir
+# kaynak: read_b8d.py (md5 f8bf26fd99f598b59dc5df797dfad9cc) ciktisi, job 7030626, Nejdet 23.11.2026 yapistirdi; zigzag, U 4.85, k 4x3x4, 15 iterasyon, QE 7.5.

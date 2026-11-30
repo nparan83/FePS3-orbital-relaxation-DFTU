@@ -1,0 +1,9 @@
+&inputhp
+  prefix = 'zzU4.85m2'
+  outdir = './out_zzU4.85m2'
+  nq1 = 2
+  nq2 = 1
+  nq3 = 2
+  conv_thr_chi = 1.0d-5
+  iverbosity = 2
+/

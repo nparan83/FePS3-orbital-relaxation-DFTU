@@ -1,0 +1,5 @@
+test,kurulum,yakinsadi,iter,acc_son,E_Ry,absmag,mtot,Tr_Fe1_up_down,wall,s_per_it,not,kaynak
+g_cc,"kolinear SR PAW, QE 7.2, zz, U 4.85, k434",EVET,60,5.1E-09,-2334.45778011,15.48,-0.00,4.96570/1.42864,6m18.48s,6,,"pasted-text-2026-11-27T12-53-43.txt (read_b11c.py; job 7076411, 02:44:12)"
+g_nc,"noncollinear SOC yok SR PAW, QE 7.2 (Liechtenstein J=0)",HAYIR,300,0.00007061,,26.96,0.29 0.00 -0.00,4.98717/0.17765,2h36m,31,g_cc ile farkli durum (absmag 27 vs 15.5; azinlik Tr 0.18 vs 1.43),"pasted-text-2026-11-27T12-53-43.txt (read_b11c.py; job 7076411, 02:44:12)"
+g_so,SOC FR PAW (Fe.rel 0.2.1),CALISMADI,0,,,,,,,,Error in routine control_checkin (1): MAXSEC negatif (paket hatasi),"pasted-text-2026-11-27T12-53-43.txt (read_b11c.py; job 7076411, 02:44:12)"
+g_sn,SOC FR NC,CALISMADI,0,,,,,,,,ayni hata,"pasted-text-2026-11-27T12-53-43.txt (read_b11c.py; job 7076411, 02:44:12)"

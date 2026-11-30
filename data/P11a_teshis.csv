@@ -1,0 +1,4 @@
+test,kurulum,iter,acc_ilk,acc_son,absmag_ilk,absmag_son,Tr1,wall,s_per_it,durum,kaynak
+zz_n0,"noncolin, lspinorb F, FR NC, U 4.85 ortho",0,,,,,,,,Error in routine average_pp (1),"pasted-text-2026-11-26T06-04-43.txt (read_b11a.py; job 7059614, 00:09:59)"
+zz_n1,"SOC, FR NC, U yok",15,9.53259439,2.31e-06,20.38,15.22,,4m48.98s,18,saglikli,"pasted-text-2026-11-26T06-04-43.txt (read_b11a.py; job 7059614, 00:09:59)"
+zz_n2,"SOC, FR NC, U 4.85 ortho",15,9.79812587,0.0376622,20.85,15.63,4.9868,5m 2.14s,19,"saglikli (15 it sinirli, yakinsamadi)","pasted-text-2026-11-26T06-04-43.txt (read_b11a.py; job 7059614, 00:09:59)"

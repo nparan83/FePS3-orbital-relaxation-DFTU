@@ -1,0 +1,7 @@
+&projwfc
+  prefix = 'zzU4.85m2'
+  outdir = './out_zzU4.85m2'
+  filpdos = 'zzU4.85m2'
+  DeltaE = 0.05
+  degauss = 0.01
+/

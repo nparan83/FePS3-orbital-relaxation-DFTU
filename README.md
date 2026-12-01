@@ -1,8 +1,12 @@
 # FePS3-orbital-relaxation-DFTU
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24708827.svg)](https://doi.org/10.5281/zenodo.24708827)
+
 Data and code for
 
 > N. Paran, *Spin-order-dependent orbital relaxation and the exchange energy scale of FePS₃ from linear-response DFT+U*, submitted to Journal of Physics and Chemistry of Solids.
+
+The version used for the article (v1.0.0) is archived on Zenodo: https://doi.org/10.5281/zenodo.24708827.
 
 The article studies bulk FePS₃ (C2/m, zigzag antiferromagnet) with collinear DFT+U and a self-consistent linear-response Hubbard parameter (U_LR = 4.88 eV). It maps the spin–orbital energy landscape of the 20-atom magnetic cell, compares direct DFT+U energies with fixed-orbital magnetic-force-theorem (TB2J) predictions, and follows the lowest states as a function of U (3.00, 4.85, 5.40, 6.00 eV).
 
